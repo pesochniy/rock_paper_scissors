@@ -4,10 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        .btn-container {
+            display: flex;
+            justify-content: center;
+        }
+        button {
+            width: 300px;
+            height: 150px;
+            font-size: 20px;
+            background-color: rgb(255, 149, 0);
+            color: white;
+            border-radius: 10px;
+        }
+        .score {
+            font-size: 30px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .round-result {
+            font-size: 22px;
+            color: purple;
+            text-align: center;
+        }
+    </style>
 </head>
 <body>
-
-    
+    <div class="score">Computer - <span id="compScore">0</span> : <span id="humanScore">0</span> - Human</div>
+    <div class="btn-container">
+        <button id="rock">Rock</button>
+        <button id="paper">Paper</button>
+        <button id="scissors">Scissors</button>
+    </div>
+    <div class="round-result"></div>
     <script src="rps.js"></script>
 </body>
 </html>
